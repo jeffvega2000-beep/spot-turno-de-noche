@@ -1,6 +1,6 @@
 # SPOT: Night Shift / Turno de noche
 
-A small platformer for **GitHub Game Off 2026** (theme: **SHIFT**). Play it on itch.io: *(itch.io link)*
+A small platformer for **GitHub Game Off 2026** (theme: **SHIFT**). Play it on itch.io: https://jeff-45.itch.io/spot-night-shift
 
 A tiny dog with a four-speed gearbox has to rescue his family from the Queen of Clean, a vacuum cleaner that woke up angry.
 
